@@ -89,8 +89,10 @@ If you want to contribute, please read [this](CONTRIBUTING.md).
 
 ### Send to Kindle
 * [Gen2Kindle](https://github.com/shashanoid/Gen2Kindle) - Search, download, convert and send files directly to your kindle from Libgen in one place.
+* [kindle-e999-study](https://github.com/sjoblom/kindle-e999-study) - CC0 14-file EPUB test dataset measuring what triggers Amazon Send to Kindle E999 errors vs. silent encoding corruption.
 * [kindlepush](https://github.com/zhengchun/kindlepush) - Subscribe RSS/Atom feeds and push mobi to your Kindle.
 * [PocketToKindle](https://github.com/sejka/PocketToKindle) - Sends your Pocket articles to kindle via email
+* [postbook-mcp](https://github.com/sjoblom/postbook-mcp) - Hosted remote MCP server (OAuth 2.1) for sending web articles, X threads, PDFs, arXiv papers, and AI assistant answers to Kindle.
 * [reddit2kindle](https://github.com/JamieMagee/reddit2kindle) - Send reddit directly to your kindle
 * [tlrl](https://github.com/sodiumjoe/tlrl) - Too long; read later. Send web pages to your kindle from the command line.
 * [wallabag-kindle-consumer](https://github.com/janLo/wallabag-kindle-consumer) - Send all articles with a certain tag to your kindle.
